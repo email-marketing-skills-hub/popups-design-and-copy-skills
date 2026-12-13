@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Studio Notes | Popup preview</title>
+<style>
+:root { color-scheme: light; font: 100%/1.5 system-ui, sans-serif; color:#241c38; background:#f7f2ff; }
+* { box-sizing:border-box; }
+body { margin:0; min-block-size:100vh; padding:clamp(1rem,5vw,4rem); }
+main { max-inline-size:42rem; margin-inline:auto; }
+.eyebrow { color:#4c358a; font-weight:700; font-size:.875rem; letter-spacing:.03em; }
+h1,h2 { line-height:1.12; margin-block:.35em; }
+h1 { font-size:clamp(2.2rem,6vw,3.6rem); }
+h2 { font-size:clamp(1.7rem,5vw,2.3rem); }
+p { margin-block:.75em 1em; }
+button,input { font:inherit; min-block-size:44px; }
+button { cursor:pointer; }
+.primary { border:0; background:#472a90; color:#fff; font-weight:700; border-radius:.65rem; padding:.7rem 1rem; }
+.primary:hover { background:#36216e; }
+button:focus-visible,input:focus-visible { outline:3px solid #532faa; outline-offset:3px; }
+dialog { border:1px solid #ded0f1; border-radius:1.25rem; padding:clamp(1.05rem,5vw,2rem); inline-size:min(29rem,calc(100% - 2rem)); max-block-size:calc(100dvh - 2rem); overflow:auto; color:inherit; background:#fff; box-shadow:0 1rem 4rem #1f0c4544; }
+dialog::backdrop { background:#24163b80; }
+.header { display:flex; align-items:center; justify-content:space-between; gap:.75rem; }
+.close { flex:none; inline-size:44px; border:1px solid #e2d7f2; border-radius:.65rem; color:#452a83; background:#f7f2ff; font-weight:700; font-size:1.25rem; }
+label { display:block; font-weight:700; margin-block-end:.35rem; }
+input { display:block; inline-size:100%; border:1px solid #7e6c9b; border-radius:.65rem; padding:.64rem; color:inherit; background:#fff; }
+form .primary { inline-size:100%; margin-block-start:.7rem; }
+.muted { color:#584b6b; font-size:.875rem; }
+.error { color:#a0263c; font-weight:600; }
+.error:empty,.result:empty { display:none; }
+.result { border-radius:.65rem; background:#e7f8f0; color:#17563e; padding:.75rem; font-weight:600; }
+</style>
+</head>
+<body>
+<main>
+<p class="eyebrow">AUTOMATIONS.APP · LOCAL HTML PREVIEW</p>
+<h1>Studio Notes</h1>
+<p>A fictional creative studio’s newsletter popup. See the mobile layout, try the form's error and success states, and close it with Escape or the close button.</p>
+<button class="primary" id="launch" type="button">Preview popup</button>
+<p class="muted">Preview only. Use <strong>reader@example.test</strong>; no email will be sent or stored.</p>
+</main>
+<dialog id="popup" aria-labelledby="offer" aria-describedby="benefit">
+<div class="header">
+  <span class="eyebrow">STUDIO NOTES · PREVIEW ONLY</span>
+  <button class="close" id="close" type="button" aria-label="Close popup" autofocus>×</button>
+</div>
+<h2 id="offer">One design idea for your Friday</h2>
+<p id="benefit">Get one layout tip and one example you can try in your next project. No promo codes, just useful ideas.</p>
+<form id="signup" novalidate>
+  <label for="email">Demo email</label>
+  <input required type="email" id="email" placeholder="reader@example.test" aria-describedby="demo-note email-error">
+  <p class="muted" id="demo-note">Use the fictional address above. This preview does not subscribe anyone.</p>
+  <p class="error" id="email-error" role="alert"></p>
+  <button class="primary" type="submit">Send me Studio Notes</button>
+</form>
+<p id="result" class="result" role="status" tabindex="-1"></p>
+</dialog>
+<script>
+const launcher = document.getElementById('launch');
+const popup = document.getElementById('popup');
+const form = document.getElementById('signup');
+const field = document.getElementById('email');
+const error = document.getElementById('email-error');
+const result = document.getElementById('result');
+launcher.addEventListener('click', () => popup.showModal());
+document.getElementById('close').addEventListener('click', () => popup.close());
+function clearError() {
+  field.removeAttribute('aria-invalid');
+  error.textContent = '';
+}
+field.addEventListener('input', clearError);
+popup.addEventListener('close', () => {
+  form.reset();
+  clearError();
+  form.hidden = false;
+  result.textContent = '';
+  launcher.focus();
+});
+form.addEventListener('submit', (event) => {
+  event.preventDefault();
+  if (field.value.trim().toLowerCase() !== 'reader@example.test') {
+    field.setAttribute('aria-invalid', 'true');
+    error.textContent = 'For this preview, enter reader@example.test.';
+    field.focus();
+    return;
+  }
+  field.value = '';
+  form.hidden = true;
+  result.textContent = 'Preview complete. On a live form, this is where you would confirm the next step. No email was sent.';
+  result.focus();
+});
+</script>
+</body>
+</html>

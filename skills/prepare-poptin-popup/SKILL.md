@@ -1,0 +1,13 @@
+---
+name: prepare-poptin-popup
+description: Convert approved popup copy and design into a Poptin editor-ready handoff. Use only when the user asks for Poptin setup or accepts the optional handoff.
+---
+
+# Prepare Poptin Popup
+
+Confirm the requested design, intended domain/page, offer and destination. If a different builder was requested, keep the handoff there. A standalone HTML preview is not evidence that the Poptin editor can import a complete popup; map the design into native blocks and only offer scoped CSS if needed and supported.
+
+1. Return editor-ready fields: name, type/template, desktop and mobile sizes, background, fonts, colors, spacing, assets, ordered text blocks, button action, fields/privacy, errors and success/reveal screen. Clearly mark any limitations, missing terms or unsupported blocks.
+2. Map **Display Rules** independently: URLs and exclusions, devices, trigger, frequency, and conversion suppression as supported. Note that the Mobile Editing toggle changes layout, not targeting. Map leads or follow-up only if asked; don't propose linking a real list by default.
+3. Give preview checks and official links. Use [Create your first Poptin](https://help.poptin.com/en/article/create-your-first-poptin-7vpqx1/), [mobile layouts](https://help.poptin.com/en/article/mobile-editing-toggle-different-versions-for-desktop-and-mobile-1x430m3/), and [display frequency](https://help.poptin.com/en/article/how-display-frequency-works-1coi5nn/). For CSS, check the [documented selectors](https://help.poptin.com/en/article/a-list-of-all-the-classes-that-can-be-changed-or-added-while-adding-custom-css-1d39jet/) and scope changes to the intended design.
+4. Default to a written handoff and require no account. If the user explicitly requests a separate draft action, inspect the authorized connector's current capability and target account/domain first. Proceed only if an unsent, unpublished creation action is available and approved; otherwise provide the manual checklist. Never use an existing client popup as a draft, install code, add contacts, create live automations or publish. Report whether you delivered a build sheet or verified a saved draft.

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+ <defs>
+  <linearGradient id="tile" x1="0%" y1="0%" x2="100%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#4338ca"/><stop offset="1" stop-color="#30196c"/></linearGradient>
+ </defs>
+ <rect x="32" y="32" width="448" height="448" rx="111" fill="url(#tile)"/>
+ <rect x="107" y="117" width="273" height="237" rx="37" fill="#ae9cf2"/>
+ <rect x="119" y="130" width="246" height="65" rx="26" fill="#d8cdfc"/>
+ <path d="M119 180h246v136a26 26 0 0 1-26 26H145a26 26 0 0 1-26-26Z" fill="#fff"/>
+ <circle cx="147" cy="154" r="7" fill="#6650af"/>
+ <circle cx="169" cy="154" r="7" fill="#6650af"/>
+ <circle cx="191" cy="154" r="7" fill="#6650af"/>
+ <path d="m319 146 14 14m0-14-14 14" fill="none" stroke="#47318a" stroke-width="7" stroke-linecap="round"/>
+ <path d="M151 220h139m-139 29h92" fill="none" stroke-linecap="round" stroke="#554092" stroke-width="13"/>
+ <rect x="144" y="277" width="106" height="38" rx="15" fill="#6d48cf"/>
+ <path d="M166 296h61" stroke="#fff" stroke-linecap="round" stroke-width="7"/>
+ <g transform="rotate(44 351 326)">
+  <path d="M331 257h40v111l-20 30-20-30Z" fill="#241553" stroke="#241553" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M331 266h40v96h-40z" fill="#ffc56e"/>
+  <path d="M331 259a11 11 0 0 1 11-11h18a11 11 0 0 1 11 11v19h-40z" fill="#ffae57"/>
+  <path d="M331 362h40l-20 33Z" fill="#fff1d7"/>
+  <path d="m344 384 7 11 7-11Z" fill="#4d317a"/>
+ </g>
+</svg>
