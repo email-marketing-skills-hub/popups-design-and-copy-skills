@@ -1,7 +1,5 @@
 # Popups Design & Copy - Automations.app
 
-![Popups Design & Copy cover](assets/readme-cover.jpg)
-
 A popup designer and copywriter for creators, agencies, nonprofits, ecommerce, SaaS, and teams in any industry. Start with the URL of a specific page and, if available, a logo, brand kit, product image, screenshot, or existing popup. Get a design that matches the page, with copy you can paste and a mobile-ready HTML preview you can open without an account.
 
 The full workflow delivers the headline, offer, CTA, form and confirmation copy, plus display rules and one test worth running. It handles newsletter and lead capture popups, promo and coupon popups, exit intent, announcement bars, slide-ins, and spin-the-wheel or other gamified designs.
