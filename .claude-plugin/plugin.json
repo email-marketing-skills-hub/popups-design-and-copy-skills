@@ -1,7 +1,7 @@
 {
   "name": "automations-app-popups-design-copy",
   "displayName": "Popups Design & Copy - Automations.app",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "license": "MIT",
   "description": "Turn your website URL and brand kit into popup design, popup copy, and mobile-ready HTML previews. Write headlines, offers, calls to action, signup forms, and success messages. Design lead capture, newsletter, discount, exit-intent, and spin-the-wheel popups for creators, agencies, ecommerce, SaaS, and any industry. Plan targeting, accessibility checks, and A/B tests. Use the result with your popup builder or optionally prepare it for Poptin.",
   "author": {"name": "Poptin", "url": "https://www.poptin.com/"},

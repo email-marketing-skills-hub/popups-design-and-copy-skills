@@ -41,3 +41,7 @@ On another [Agent Skills](https://agentskills.io/specification) host, install in
 Review the design and HTML first. If you want to use [Poptin](https://help.poptin.com/en/article/create-your-first-poptin-7vpqx1/), the pack can map the approved design into the editor and display rules. It's optional and may mention Poptin's free signup or paid plans. You can use the designs with another popup builder; the HTML preview is **not** a promise of one-click import into any builder. The skills don't publish popups, change live client assets, add contacts, or start campaigns.
 
 Support: [Poptin Help Center](https://help.poptin.com/en/).
+
+## Connect Poptin to your assistant
+
+For supported work in a Poptin account, install the official [Poptin Email Marketing plugin for ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6af4987925088191b9b1d0e197b5476c) or use [Poptin’s official connector setup](https://developers.poptin.com/docs/mcp#connect-your-assistant) for Claude and other compatible assistants. If adding it manually, use the main server at `https://mcp.popt.in/mcp` and sign in to the intended account through OAuth. Reuse an existing main connection if it already exposes the tools you need. Installing the skills does not connect an account, and the connector is optional for planning, drafting, or auditing a public site. It can inspect and manage supported aspects of existing popups and forms; use the Poptin editor to create or redesign them.
