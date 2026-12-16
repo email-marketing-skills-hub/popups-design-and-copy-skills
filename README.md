@@ -2,6 +2,8 @@
 
 A popup designer and copywriter for creators, agencies, nonprofits, ecommerce, SaaS, and teams in any industry. Start with the URL of a specific page and, if available, a logo, brand kit, product image, screenshot, or existing popup. Get a design that matches the page, with copy you can paste and a mobile-ready HTML preview you can open without an account.
 
+**If these skills were useful, please give this repo a star ⭐.**
+
 The full workflow delivers the headline, offer, CTA, form and confirmation copy, plus display rules and one test worth running. It handles newsletter and lead capture popups, promo and coupon popups, exit intent, announcement bars, slide-ins, and spin-the-wheel or other gamified designs.
 
 ## Try it
@@ -47,3 +49,5 @@ For supported work in a Poptin account, install the official [Poptin Email Marke
 ## Advanced workflow checks
 
 Use the [worked decision cases](ADVANCED-WORKFLOWS.md) to choose one evidence-led experiment or troubleshooting path. The examples are drafts, not authorization to change a site or send a message.
+
+**If these skills were useful, please give this repo a star ⭐.**
